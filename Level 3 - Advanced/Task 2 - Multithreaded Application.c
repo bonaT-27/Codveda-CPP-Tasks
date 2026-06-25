@@ -4,7 +4,7 @@
  * Domain: C/C++ Development
  * 
  * Description: Simulates producer-consumer problem using pthreads
- * Author: Codveda Technology Internship
+ * Author: Bona Tamirat
  * 
  * Compile with: gcc producer_consumer.c -o producer_consumer -pthread
  */
